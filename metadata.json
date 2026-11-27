@@ -1,0 +1,6 @@
+{
+  "name": "Treasure Hunter",
+  "description": "Treasure Hunter — 30-second Fruits & Meat arcade prediction game with live prize pool, daily leaderboard, and treasure chest milestones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

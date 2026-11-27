@@ -1,0 +1,174 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #03190c;
+    font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    overflow-x: hidden;
+  }
+}
+
+.font-arcade {
+  font-family: 'Barlow Condensed', 'Outfit', sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Faceted emerald geometric background matching Screenshots 3 & 4 */
+.bg-faceted-emerald {
+  background-color: #095b1e;
+  background-image:
+    linear-gradient(135deg, rgba(24, 152, 54, 0.35) 25%, transparent 25%),
+    linear-gradient(225deg, rgba(4, 58, 18, 0.45) 25%, transparent 25%),
+    linear-gradient(45deg, rgba(26, 168, 60, 0.25) 25%, transparent 25%),
+    linear-gradient(315deg, rgba(2, 46, 13, 0.5) 25%, #0a6321 25%);
+  background-position: 60px 0, 60px 0, 0 0, 0 0;
+  background-size: 120px 120px;
+}
+
+/* Orange glossy 3D beveled tile matching Screenshot 1 */
+.tile-amber {
+  background: linear-gradient(180deg, #e5833c 0%, #c66227 52%, #e67d34 100%);
+  box-shadow:
+    inset 0 2px 2px rgba(255, 222, 173, 0.55),
+    inset 0 -3px 5px rgba(108, 36, 7, 0.65),
+    0 3px 6px rgba(0, 0, 0, 0.48);
+  border: 1.5px solid #f0a45e;
+}
+
+.tile-amber-active {
+  background: linear-gradient(180deg, #ffca52 0%, #f59326 48%, #ffbb3b 100%);
+  box-shadow:
+    0 0 18px 4px rgba(255, 224, 92, 0.92),
+    inset 0 0 14px rgba(255, 255, 210, 0.85),
+    0 0 0 3px #fff3a1;
+  border: 2px solid #fffbe0;
+  transform: scale(1.03);
+}
+
+/* Center red countdown square matching Screenshot 1 */
+.timer-box-red {
+  background: radial-gradient(circle at 50% 35%, #b9141c 0%, #7d060d 62%, #4a0206 100%);
+  box-shadow:
+    inset 0 2px 6px rgba(255, 110, 110, 0.35),
+    inset 0 -4px 8px rgba(0, 0, 0, 0.7);
+}
+
+/* Bright emerald LED marquee border around the center timer */
+.timer-marquee-frame {
+  background: linear-gradient(145deg, #2be478 0%, #0ea84c 48%, #20d46b 100%);
+  box-shadow:
+    0 0 12px rgba(34, 238, 116, 0.55),
+    inset 0 0 6px rgba(255, 255, 255, 0.65);
+}
+
+/* Warm golden cabinet frame matching Screenshot 1 & 2 */
+.cabinet-gold-frame {
+  background: linear-gradient(180deg, #fef0b0 0%, #e7be6a 18%, #f8df97 50%, #d49d44 85%, #f0c975 100%);
+  box-shadow:
+    inset 0 2px 3px rgba(255, 255, 240, 0.85),
+    inset 0 -2px 4px rgba(128, 76, 16, 0.6),
+    0 8px 28px rgba(0, 0, 0, 0.65);
+}
+
+/* Warm brown wood/leather bottom panels */
+.panel-wood {
+  background: linear-gradient(180deg, #8b471c 0%, #753915 100%);
+  box-shadow:
+    inset 0 1px 2px rgba(255, 189, 130, 0.25),
+    inset 0 -2px 3px rgba(45, 18, 4, 0.55);
+  border: 1px solid rgba(196, 122, 62, 0.35);
+}
+
+.panel-wood-outer {
+  background: linear-gradient(180deg, #b8662c 0%, #994e1f 40%, #8a4319 100%);
+}
+
+/* Odometer digit slot */
+.digit-slot {
+  background: linear-gradient(180deg, #07190e 0%, #10321d 48%, #071b0f 52%, #0c2616 100%);
+  box-shadow:
+    inset 0 2px 3px rgba(0, 0, 0, 0.85),
+    inset 0 -1px 1px rgba(120, 210, 150, 0.12);
+}
+
+/* Leaderboard rank row gradients matching Screenshot 2 */
+.rank-row-1 {
+  background: linear-gradient(90deg, #f3a847 0%, #f5c678 52%, #e69d43 100%);
+}
+.rank-row-2 {
+  background: linear-gradient(90deg, #a7bfd9 0%, #d2e4f6 52%, #9ebad8 100%);
+}
+.rank-row-3 {
+  background: linear-gradient(90deg, #cf9884 0%, #e7beac 52%, #c98f79 100%);
+}
+
+/* Subtle custom scrollbar for leaderboard */
+.custom-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scroll::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: rgba(244, 206, 122, 0.45);
+  border-radius: 4px;
+}
+
+@keyframes ledPulse {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+@keyframes sparkleFloat {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(0.75) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.18) rotate(18deg);
+  }
+}
+
+@keyframes prizePop {
+  0% {
+    opacity: 0;
+    transform: scale(0.72) translateY(20px);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.04) translateY(-2px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-led {
+  animation: ledPulse 1.1s ease-in-out infinite;
+}
+
+.animate-sparkle {
+  animation: sparkleFloat 1.8s ease-in-out infinite;
+}
+
+.animate-prize-pop {
+  animation: prizePop 0.38s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
